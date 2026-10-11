@@ -1,13 +1,14 @@
 {
-  "AC59ED5628064E12249E86A054C209A2": {
-    "id": "AC59ED5628064E12249E86A054C209A2",
+  "AC214340E8AFD2BABFDCDA152303AC21": {
+    "id": "AC214340E8AFD2BABFDCDA152303AC21",
     "sender": "6281973145146@s.whatsapp.net",
     "name": "𝘿𝙚𝙡𝙩𝙖 Z1",
     "type": "imageMessage",
-    "arrivedAt": "2026-10-03T06:15:58.070Z",
+    "arrivedAt": "2026-10-08T11:18:07.388Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐋",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6281973145146",
@@ -16,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6281973145146@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC59ED5628064E12249E86A054C209A2",
+      "id": "AC214340E8AFD2BABFDCDA152303AC21",
       "participant": "245023656403118@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-03T06:16:09.309Z",
+    "updatedAt": "2026-10-08T11:18:09.143Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6281973145146@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC59ED5628064E12249E86A054C209A2",
+        "id": "AC214340E8AFD2BABFDCDA152303AC21",
         "participant": "245023656403118@lid",
         "addressingMode": "lid"
       },
@@ -34,11 +35,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6281973145146@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC59ED5628064E12249E86A054C209A2",
+        "id": "AC214340E8AFD2BABFDCDA152303AC21",
         "participant": "6281973145146@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-03T06:16:09.309Z"
+    "processedAt": "2026-10-08T11:18:09.143Z"
   }
 }

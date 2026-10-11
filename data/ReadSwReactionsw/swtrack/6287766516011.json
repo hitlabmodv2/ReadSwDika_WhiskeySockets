@@ -1,96 +1,13 @@
 {
-  "A5C1995D0583A35E4C4F8B348D14876B": {
-    "id": "A5C1995D0583A35E4C4F8B348D14876B",
+  "A5CDBA827D89572D7D842C52F2F3AB4C": {
+    "id": "A5CDBA827D89572D7D842C52F2F3AB4C",
     "sender": "6287766516011@s.whatsapp.net",
     "name": "Abauu'u",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-02T13:59:06.494Z",
+    "arrivedAt": "2026-10-08T04:11:10.427Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐋",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6287766516011",
-    "resolvedPn": "6287766516011@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6287766516011@s.whatsapp.net",
-      "fromMe": false,
-      "id": "A5C1995D0583A35E4C4F8B348D14876B",
-      "participant": "248627335299292@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-02T13:59:22.406Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6287766516011@s.whatsapp.net",
-        "fromMe": false,
-        "id": "A5C1995D0583A35E4C4F8B348D14876B",
-        "participant": "248627335299292@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6287766516011@s.whatsapp.net",
-        "fromMe": false,
-        "id": "A5C1995D0583A35E4C4F8B348D14876B",
-        "participant": "6287766516011@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-02T13:59:22.406Z"
-  },
-  "3EB0263F2C3D8BFAF3507C": {
-    "id": "3EB0263F2C3D8BFAF3507C",
-    "sender": "6287766516011@s.whatsapp.net",
-    "name": "Abauu'u",
-    "type": "videoMessage",
-    "arrivedAt": "2026-10-02T14:00:20.246Z",
-    "read": true,
-    "reacted": true,
-    "emoji": "🐟",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6287766516011",
-    "resolvedPn": "6287766516011@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6287766516011@s.whatsapp.net",
-      "fromMe": false,
-      "id": "3EB0263F2C3D8BFAF3507C",
-      "participant": "248627335299292@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-02T14:00:26.585Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6287766516011@s.whatsapp.net",
-        "fromMe": false,
-        "id": "3EB0263F2C3D8BFAF3507C",
-        "participant": "248627335299292@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6287766516011@s.whatsapp.net",
-        "fromMe": false,
-        "id": "3EB0263F2C3D8BFAF3507C",
-        "participant": "6287766516011@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-02T14:00:26.585Z"
-  },
-  "A524ADEE148A2A1A3FA6138486F2AAAC": {
-    "id": "A524ADEE148A2A1A3FA6138486F2AAAC",
-    "sender": "6287766516011@s.whatsapp.net",
-    "name": "Abauu'u",
-    "type": "videoMessage",
-    "arrivedAt": "2026-10-02T14:00:25.814Z",
-    "read": false,
     "reacted": false,
+    "reactionExpected": false,
     "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
@@ -100,23 +17,41 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6287766516011@s.whatsapp.net",
       "fromMe": false,
-      "id": "A524ADEE148A2A1A3FA6138486F2AAAC",
+      "id": "A5CDBA827D89572D7D842C52F2F3AB4C",
       "participant": "248627335299292@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:29.138Z",
-    "deleted": true,
-    "deletedAt": "2026-10-02T14:00:29.138Z"
+    "updatedAt": "2026-10-08T04:11:21.085Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6287766516011@s.whatsapp.net",
+        "fromMe": false,
+        "id": "A5CDBA827D89572D7D842C52F2F3AB4C",
+        "participant": "248627335299292@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6287766516011@s.whatsapp.net",
+        "fromMe": false,
+        "id": "A5CDBA827D89572D7D842C52F2F3AB4C",
+        "participant": "6287766516011@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-08T04:11:21.085Z"
   },
-  "A561A518AF0DC66FF629E99603E9A55D": {
-    "id": "A561A518AF0DC66FF629E99603E9A55D",
+  "A53DE4EEE412FAC913051E06A31D7C5C": {
+    "id": "A53DE4EEE412FAC913051E06A31D7C5C",
     "sender": "6287766516011@s.whatsapp.net",
     "name": "Abauu'u",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-02T14:00:32.444Z",
+    "arrivedAt": "2026-10-08T11:18:07.332Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐟",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6287766516011",
@@ -125,17 +60,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6287766516011@s.whatsapp.net",
       "fromMe": false,
-      "id": "A561A518AF0DC66FF629E99603E9A55D",
+      "id": "A53DE4EEE412FAC913051E06A31D7C5C",
       "participant": "248627335299292@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:40.477Z",
+    "updatedAt": "2026-10-08T11:18:13.135Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6287766516011@s.whatsapp.net",
         "fromMe": false,
-        "id": "A561A518AF0DC66FF629E99603E9A55D",
+        "id": "A53DE4EEE412FAC913051E06A31D7C5C",
         "participant": "248627335299292@lid",
         "addressingMode": "lid"
       },
@@ -143,53 +78,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6287766516011@s.whatsapp.net",
         "fromMe": false,
-        "id": "A561A518AF0DC66FF629E99603E9A55D",
+        "id": "A53DE4EEE412FAC913051E06A31D7C5C",
         "participant": "6287766516011@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:00:40.476Z"
-  },
-  "A57612757CEA756893FC72EBEC98FD62": {
-    "id": "A57612757CEA756893FC72EBEC98FD62",
-    "sender": "6287766516011@s.whatsapp.net",
-    "name": "Abauu'u",
-    "type": "videoMessage",
-    "arrivedAt": "2026-10-03T06:15:54.838Z",
-    "read": true,
-    "reacted": true,
-    "emoji": "🐬",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6287766516011",
-    "resolvedPn": "6287766516011@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6287766516011@s.whatsapp.net",
-      "fromMe": false,
-      "id": "A57612757CEA756893FC72EBEC98FD62",
-      "participant": "248627335299292@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-03T06:16:11.770Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6287766516011@s.whatsapp.net",
-        "fromMe": false,
-        "id": "A57612757CEA756893FC72EBEC98FD62",
-        "participant": "248627335299292@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6287766516011@s.whatsapp.net",
-        "fromMe": false,
-        "id": "A57612757CEA756893FC72EBEC98FD62",
-        "participant": "6287766516011@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-03T06:16:11.770Z"
+    "processedAt": "2026-10-08T11:18:13.135Z"
   }
 }

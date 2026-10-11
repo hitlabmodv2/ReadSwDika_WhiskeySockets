@@ -1,13 +1,14 @@
 {
-  "AC1F3DE0A769F83D056C60F8517CE84C": {
-    "id": "AC1F3DE0A769F83D056C60F8517CE84C",
+  "AC516C7E931606CFDA08F7F1913B6A7D": {
+    "id": "AC516C7E931606CFDA08F7F1913B6A7D",
     "sender": "6285216433695@s.whatsapp.net",
     "name": "apalah dia",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-02T14:00:10.434Z",
+    "arrivedAt": "2026-10-07T09:05:55.421Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐬",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285216433695",
@@ -16,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285216433695@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC1F3DE0A769F83D056C60F8517CE84C",
+      "id": "AC516C7E931606CFDA08F7F1913B6A7D",
       "participant": "225670600900759@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:20.375Z",
+    "updatedAt": "2026-10-07T09:05:57.403Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC1F3DE0A769F83D056C60F8517CE84C",
+        "id": "AC516C7E931606CFDA08F7F1913B6A7D",
         "participant": "225670600900759@lid",
         "addressingMode": "lid"
       },
@@ -34,22 +35,23 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC1F3DE0A769F83D056C60F8517CE84C",
+        "id": "AC516C7E931606CFDA08F7F1913B6A7D",
         "participant": "6285216433695@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:00:20.375Z"
+    "processedAt": "2026-10-07T09:05:57.402Z"
   },
-  "AC5D2056C03CBC06D777B8AFC339AA41": {
-    "id": "AC5D2056C03CBC06D777B8AFC339AA41",
+  "AC7C53417D3EAFD3FFD2F0619E404C33": {
+    "id": "AC7C53417D3EAFD3FFD2F0619E404C33",
     "sender": "6285216433695@s.whatsapp.net",
     "name": "apalah dia",
     "type": "imageMessage",
-    "arrivedAt": "2026-10-02T14:00:23.346Z",
+    "arrivedAt": "2026-10-07T09:05:55.852Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐋",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285216433695",
@@ -58,17 +60,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285216433695@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC5D2056C03CBC06D777B8AFC339AA41",
+      "id": "AC7C53417D3EAFD3FFD2F0619E404C33",
       "participant": "225670600900759@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:40.084Z",
+    "updatedAt": "2026-10-07T09:06:01.887Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC5D2056C03CBC06D777B8AFC339AA41",
+        "id": "AC7C53417D3EAFD3FFD2F0619E404C33",
         "participant": "225670600900759@lid",
         "addressingMode": "lid"
       },
@@ -76,64 +78,23 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC5D2056C03CBC06D777B8AFC339AA41",
+        "id": "AC7C53417D3EAFD3FFD2F0619E404C33",
         "participant": "6285216433695@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:00:40.083Z"
+    "processedAt": "2026-10-07T09:06:01.887Z"
   },
-  "ACFF4C813FAB28518E389B391CA5BC13": {
-    "id": "ACFF4C813FAB28518E389B391CA5BC13",
-    "sender": "6285216433695@s.whatsapp.net",
-    "name": "apalah dia",
-    "type": "imageMessage",
-    "arrivedAt": "2026-10-02T14:00:37.673Z",
-    "read": true,
-    "reacted": true,
-    "emoji": "🐬",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6285216433695",
-    "resolvedPn": "6285216433695@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6285216433695@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACFF4C813FAB28518E389B391CA5BC13",
-      "participant": "225670600900759@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-02T14:00:46.068Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACFF4C813FAB28518E389B391CA5BC13",
-        "participant": "225670600900759@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACFF4C813FAB28518E389B391CA5BC13",
-        "participant": "6285216433695@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-02T14:00:46.068Z"
-  },
-  "ACDC810865A20B991C55C89E1147C3FC": {
-    "id": "ACDC810865A20B991C55C89E1147C3FC",
+  "AC0814452FC525A627161CAB6A53DBE9": {
+    "id": "AC0814452FC525A627161CAB6A53DBE9",
     "sender": "6285216433695@s.whatsapp.net",
     "name": "apalah dia",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-02T14:00:37.864Z",
+    "arrivedAt": "2026-10-08T04:11:10.033Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐡",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285216433695",
@@ -142,17 +103,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285216433695@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACDC810865A20B991C55C89E1147C3FC",
+      "id": "AC0814452FC525A627161CAB6A53DBE9",
       "participant": "225670600900759@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:40.224Z",
+    "updatedAt": "2026-10-08T04:11:19.117Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACDC810865A20B991C55C89E1147C3FC",
+        "id": "AC0814452FC525A627161CAB6A53DBE9",
         "participant": "225670600900759@lid",
         "addressingMode": "lid"
       },
@@ -160,22 +121,23 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACDC810865A20B991C55C89E1147C3FC",
+        "id": "AC0814452FC525A627161CAB6A53DBE9",
         "participant": "6285216433695@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:00:40.224Z"
+    "processedAt": "2026-10-08T04:11:19.117Z"
   },
-  "ACEF92872A15660C7B054AEE43695CC8": {
-    "id": "ACEF92872A15660C7B054AEE43695CC8",
+  "ACF8954EAEA78D57058B9C6F4A241E44": {
+    "id": "ACF8954EAEA78D57058B9C6F4A241E44",
     "sender": "6285216433695@s.whatsapp.net",
     "name": "apalah dia",
     "type": "imageMessage",
-    "arrivedAt": "2026-10-02T14:29:55.245Z",
+    "arrivedAt": "2026-10-08T04:11:11.128Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐬",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285216433695",
@@ -184,17 +146,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285216433695@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACEF92872A15660C7B054AEE43695CC8",
+      "id": "ACF8954EAEA78D57058B9C6F4A241E44",
       "participant": "225670600900759@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:30:15.725Z",
+    "updatedAt": "2026-10-08T04:11:20.689Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACEF92872A15660C7B054AEE43695CC8",
+        "id": "ACF8954EAEA78D57058B9C6F4A241E44",
         "participant": "225670600900759@lid",
         "addressingMode": "lid"
       },
@@ -202,137 +164,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285216433695@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACEF92872A15660C7B054AEE43695CC8",
+        "id": "ACF8954EAEA78D57058B9C6F4A241E44",
         "participant": "6285216433695@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:30:15.725Z"
-  },
-  "AC2938B5F8E7A227384CFF25FB092DCA": {
-    "id": "AC2938B5F8E7A227384CFF25FB092DCA",
-    "sender": "6285216433695@s.whatsapp.net",
-    "name": "apalah dia",
-    "type": "extendedTextMessage",
-    "arrivedAt": "2026-10-02T14:31:44.713Z",
-    "read": true,
-    "reacted": true,
-    "emoji": "🐡",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6285216433695",
-    "resolvedPn": "6285216433695@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6285216433695@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC2938B5F8E7A227384CFF25FB092DCA",
-      "participant": "225670600900759@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-02T14:31:57.362Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC2938B5F8E7A227384CFF25FB092DCA",
-        "participant": "225670600900759@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC2938B5F8E7A227384CFF25FB092DCA",
-        "participant": "6285216433695@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-02T14:31:57.362Z"
-  },
-  "ACAD2065D2A2556EC217946A54BA8EDC": {
-    "id": "ACAD2065D2A2556EC217946A54BA8EDC",
-    "sender": "6285216433695@s.whatsapp.net",
-    "name": "apalah dia",
-    "type": "extendedTextMessage",
-    "arrivedAt": "2026-10-02T14:38:15.268Z",
-    "read": true,
-    "reacted": true,
-    "emoji": "🐳",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6285216433695",
-    "resolvedPn": "6285216433695@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6285216433695@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACAD2065D2A2556EC217946A54BA8EDC",
-      "participant": "225670600900759@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-02T14:38:18.333Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACAD2065D2A2556EC217946A54BA8EDC",
-        "participant": "225670600900759@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACAD2065D2A2556EC217946A54BA8EDC",
-        "participant": "6285216433695@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-02T14:38:18.333Z"
-  },
-  "ACB223B4B79877C16059751F919F9D15": {
-    "id": "ACB223B4B79877C16059751F919F9D15",
-    "sender": "6285216433695@s.whatsapp.net",
-    "name": "apalah dia",
-    "type": "imageMessage",
-    "arrivedAt": "2026-10-03T06:15:54.882Z",
-    "read": true,
-    "reacted": true,
-    "emoji": "🐠",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "6285216433695",
-    "resolvedPn": "6285216433695@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "6285216433695@s.whatsapp.net",
-      "fromMe": false,
-      "id": "ACB223B4B79877C16059751F919F9D15",
-      "participant": "225670600900759@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-03T06:16:06.089Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACB223B4B79877C16059751F919F9D15",
-        "participant": "225670600900759@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "6285216433695@s.whatsapp.net",
-        "fromMe": false,
-        "id": "ACB223B4B79877C16059751F919F9D15",
-        "participant": "6285216433695@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-03T06:16:06.089Z"
+    "processedAt": "2026-10-08T04:11:20.689Z"
   }
 }

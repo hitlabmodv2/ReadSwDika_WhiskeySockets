@@ -274,3 +274,31 @@ mtime_ms = 1790507452398
 storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:92b693ff-37c5-4aaf-bfba-92e5a54c4b3e/83fbc7ae-69d7-413d-91a6-29f23c9bd226/a2999d0f-bc6b-4646-8d4d-b871cd6efbec"
 storage_version_token = "1790507479610163"
 content_type = "image/png"
+
+[[outputs]]
+id = "8C8Rk2nfdWhtPgt2heUmN"
+uri = "file://backups/wilybot-source-20261008.zip"
+type = "unspecified"
+title = "Backup source Wily Bot"
+description = "Arsip source code dan package manifests per 8 Okt 2026. File .env, config.json, token, sesi WhatsApp, data runtime, log, node_modules, dan Git metadata dikecualikan."
+logical_id = "ab4d56c4-ca9b-4878-a5b6-83efed288b19"
+content_hash = "sha256:0d58e8913d4344e4753a2152ffb562b682fb6b51f26e219d6ed4724c4bc6a457"
+size = 7949865
+mtime_ms = 1791458918332
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:79d34599-b857-4751-83af-c1c649994ecd/ab4d56c4-ca9b-4878-a5b6-83efed288b19/cf4022bd-af00-44c6-8c58-1530f1ad201b"
+storage_version_token = "1791458932637302"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "u6JMlTfFmrDXc63XyIhw4"
+uri = "file://backups/wilybot-project-download-20261008.zip"
+type = "unspecified"
+title = "Unduhan backup project Wily Bot (termasuk .env)"
+description = "ZIP diperbarui: .env ikut disertakan sesuai permintaan. Tetap mengecualikan node_modules, package-lock.json, .agents, .config, .git, sesi WhatsApp, data runtime, log, cache, dan file sementara."
+logical_id = "e7699d89-1cb1-4bad-807a-bbae0274bcf2"
+content_hash = "sha256:c76c1ef0c7b31f09b9e98905a63183efc81b4ecbd4aec336c1c561488f46db90"
+size = 65069044
+mtime_ms = 1791464128510
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:79d34599-b857-4751-83af-c1c649994ecd/e7699d89-1cb1-4bad-807a-bbae0274bcf2/51e6fa74-1b43-4b96-b598-4552fedea1df"
+storage_version_token = "1791464136038072"
+content_type = "application/octet-stream"
