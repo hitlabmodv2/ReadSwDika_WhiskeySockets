@@ -1,0 +1,45 @@
+{
+  "ACCBA32AC39DEC2F7CB3070C5408D859": {
+    "id": "ACCBA32AC39DEC2F7CB3070C5408D859",
+    "sender": "6282398295590@s.whatsapp.net",
+    "name": "Isami Minato",
+    "type": "videoMessage",
+    "arrivedAt": "2026-10-05T08:49:54.933Z",
+    "read": true,
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6282398295590",
+    "resolvedPn": "6282398295590@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6282398295590@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ACCBA32AC39DEC2F7CB3070C5408D859",
+      "participant": "138250819784817@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-10-05T08:49:59.163Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6282398295590@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACCBA32AC39DEC2F7CB3070C5408D859",
+        "participant": "138250819784817@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6282398295590@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACCBA32AC39DEC2F7CB3070C5408D859",
+        "participant": "6282398295590@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-05T08:49:59.162Z"
+  }
+}

@@ -1,13 +1,14 @@
 {
-  "ACCDAD608B886A796C22774B6ABFE4CC": {
-    "id": "ACCDAD608B886A796C22774B6ABFE4CC",
+  "AC7AD040784D633EC1093BF95598FC7B": {
+    "id": "AC7AD040784D633EC1093BF95598FC7B",
     "sender": "6281527116245@s.whatsapp.net",
     "name": "Liu Jing (刘静)",
-    "type": "videoMessage",
-    "arrivedAt": "2026-09-27T09:46:31.322Z",
+    "type": "imageMessage",
+    "arrivedAt": "2026-10-08T11:18:07.385Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐬",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6281527116245",
@@ -16,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6281527116245@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACCDAD608B886A796C22774B6ABFE4CC",
+      "id": "AC7AD040784D633EC1093BF95598FC7B",
       "participant": "273469174468614@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-09-27T09:46:40.588Z",
+    "updatedAt": "2026-10-08T11:18:23.919Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6281527116245@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACCDAD608B886A796C22774B6ABFE4CC",
+        "id": "AC7AD040784D633EC1093BF95598FC7B",
         "participant": "273469174468614@lid",
         "addressingMode": "lid"
       },
@@ -34,11 +35,11 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6281527116245@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACCDAD608B886A796C22774B6ABFE4CC",
+        "id": "AC7AD040784D633EC1093BF95598FC7B",
         "participant": "6281527116245@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-09-27T09:46:40.588Z"
+    "processedAt": "2026-10-08T11:18:23.919Z"
   }
 }

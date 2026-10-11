@@ -1,13 +1,14 @@
 {
-  "ACC6295891A4B4DCB0531AF2D5543B3B": {
-    "id": "ACC6295891A4B4DCB0531AF2D5543B3B",
+  "AC0A4DBC6DD9355CED55AC28F7DD991C": {
+    "id": "AC0A4DBC6DD9355CED55AC28F7DD991C",
     "sender": "6285703470436@s.whatsapp.net",
     "name": "FARID",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-03T14:05:38.687Z",
+    "arrivedAt": "2026-10-08T04:11:10.424Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐋",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285703470436",
@@ -16,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285703470436@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACC6295891A4B4DCB0531AF2D5543B3B",
+      "id": "AC0A4DBC6DD9355CED55AC28F7DD991C",
       "participant": "248206579503211@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-04T08:09:32.267Z",
+    "updatedAt": "2026-10-08T04:11:21.698Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285703470436@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACC6295891A4B4DCB0531AF2D5543B3B",
+        "id": "AC0A4DBC6DD9355CED55AC28F7DD991C",
         "participant": "248206579503211@lid",
         "addressingMode": "lid"
       },
@@ -34,27 +35,23 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285703470436@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACC6295891A4B4DCB0531AF2D5543B3B",
+        "id": "AC0A4DBC6DD9355CED55AC28F7DD991C",
         "participant": "6285703470436@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-03T14:05:42.886Z",
-    "retriedOnStartup": true,
-    "retriedAt": "2026-10-03T14:38:46.855Z",
-    "deleted": true,
-    "deletedAt": "2026-10-04T08:09:32.267Z"
+    "processedAt": "2026-10-08T04:11:21.698Z"
   },
-  "ACDFD7BF7792DDFCB2B9C8FF9317A5B7": {
-    "id": "ACDFD7BF7792DDFCB2B9C8FF9317A5B7",
+  "AC0C2063911049F0B4A45B570BE2127B": {
+    "id": "AC0C2063911049F0B4A45B570BE2127B",
     "sender": "6285703470436@s.whatsapp.net",
     "name": "FARID",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-04T09:30:20.465Z",
+    "arrivedAt": "2026-10-08T11:18:07.324Z",
     "read": true,
-    "reacted": true,
-    "reactionExpected": true,
-    "emoji": "🐠",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6285703470436",
@@ -63,17 +60,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6285703470436@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACDFD7BF7792DDFCB2B9C8FF9317A5B7",
+      "id": "AC0C2063911049F0B4A45B570BE2127B",
       "participant": "248206579503211@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-04T09:30:22.473Z",
+    "updatedAt": "2026-10-08T11:18:10.245Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285703470436@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACDFD7BF7792DDFCB2B9C8FF9317A5B7",
+        "id": "AC0C2063911049F0B4A45B570BE2127B",
         "participant": "248206579503211@lid",
         "addressingMode": "lid"
       },
@@ -81,11 +78,97 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6285703470436@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACDFD7BF7792DDFCB2B9C8FF9317A5B7",
+        "id": "AC0C2063911049F0B4A45B570BE2127B",
         "participant": "6285703470436@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-04T09:30:22.473Z"
+    "processedAt": "2026-10-08T11:18:10.245Z"
+  },
+  "ACDB9EDFA5032B09175B7552346975E9": {
+    "id": "ACDB9EDFA5032B09175B7552346975E9",
+    "sender": "6285703470436@s.whatsapp.net",
+    "name": "FARID",
+    "type": "videoMessage",
+    "arrivedAt": "2026-10-08T11:18:07.576Z",
+    "read": true,
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6285703470436",
+    "resolvedPn": "6285703470436@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6285703470436@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ACDB9EDFA5032B09175B7552346975E9",
+      "participant": "248206579503211@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-10-08T11:18:11.619Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285703470436@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACDB9EDFA5032B09175B7552346975E9",
+        "participant": "248206579503211@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285703470436@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACDB9EDFA5032B09175B7552346975E9",
+        "participant": "6285703470436@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-08T11:18:11.619Z"
+  },
+  "d8d88bbe-93ba-4194-ba54-9ec46a684e19": {
+    "id": "d8d88bbe-93ba-4194-ba54-9ec46a684e19",
+    "sender": "6285703470436@s.whatsapp.net",
+    "name": "FARID",
+    "type": "videoMessage",
+    "arrivedAt": "2026-10-08T11:18:07.577Z",
+    "read": true,
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6285703470436",
+    "resolvedPn": "6285703470436@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6285703470436@s.whatsapp.net",
+      "fromMe": false,
+      "id": "d8d88bbe-93ba-4194-ba54-9ec46a684e19",
+      "participant": "248206579503211@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-10-08T11:18:14.615Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285703470436@s.whatsapp.net",
+        "fromMe": false,
+        "id": "d8d88bbe-93ba-4194-ba54-9ec46a684e19",
+        "participant": "248206579503211@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6285703470436@s.whatsapp.net",
+        "fromMe": false,
+        "id": "d8d88bbe-93ba-4194-ba54-9ec46a684e19",
+        "participant": "6285703470436@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-08T11:18:14.615Z"
   }
 }

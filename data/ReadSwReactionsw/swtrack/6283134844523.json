@@ -20,7 +20,7 @@
       "participant": "239328697536578@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-04T09:13:20.006Z",
+    "updatedAt": "2026-10-05T07:55:42.382Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
@@ -41,6 +41,8 @@
     ],
     "processedAt": "2026-10-04T08:09:44.086Z",
     "retriedOnStartup": true,
-    "retriedAt": "2026-10-04T09:13:20.006Z"
+    "retriedAt": "2026-10-04T09:13:20.006Z",
+    "deleted": true,
+    "deletedAt": "2026-10-05T07:55:42.382Z"
   }
 }

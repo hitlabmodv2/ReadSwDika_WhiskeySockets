@@ -2,6 +2,86 @@
   "events": [
     {
       "type": "connected",
+      "connectedAt": "2026-10-08T11:29:39.211Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-08T11:17:58.896Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-08T06:02:07.379Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-08T04:10:41.228Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-07T09:05:26.234Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T10:28:55.531Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T09:59:07.356Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T09:28:57.075Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T08:58:48.900Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T08:29:02.104Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T07:58:58.559Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T07:28:58.812Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T06:58:52.223Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-06T06:35:03.646Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-05T23:34:34.928Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-05T21:32:30.603Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-05T13:50:40.038Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-05T08:05:08.196Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-05T07:55:13.965Z"
+    },
+    {
+      "type": "connected",
+      "connectedAt": "2026-10-04T11:27:12.219Z"
+    },
+    {
+      "type": "connected",
       "connectedAt": "2026-10-04T09:27:04.600Z"
     },
     {
@@ -90,6 +170,6 @@
       "sessionExpireAt": "2026-10-03T06:26:32.637Z"
     }
   ],
-  "lastUpdated": "2026-10-04T09:27:04.601Z",
+  "lastUpdated": "2026-10-08T11:29:39.212Z",
   "sessionStart": "2026-10-03T06:23:32.668Z"
 }

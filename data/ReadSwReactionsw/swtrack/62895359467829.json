@@ -1,13 +1,14 @@
 {
-  "AC450F7375A2E516CCDDF6831E533EE9": {
-    "id": "AC450F7375A2E516CCDDF6831E533EE9",
+  "AC024A735925245BBB44E947CD053DBC": {
+    "id": "AC024A735925245BBB44E947CD053DBC",
     "sender": "62895359467829@s.whatsapp.net",
     "name": "Tisna",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-02T14:00:46.655Z",
+    "arrivedAt": "2026-10-05T13:50:40.147Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐙",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "62895359467829",
@@ -16,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "62895359467829@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC450F7375A2E516CCDDF6831E533EE9",
+      "id": "AC024A735925245BBB44E947CD053DBC",
       "participant": "198689532428341@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:57.362Z",
+    "updatedAt": "2026-10-06T10:28:55.526Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "62895359467829@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC450F7375A2E516CCDDF6831E533EE9",
+        "id": "AC024A735925245BBB44E947CD053DBC",
         "participant": "198689532428341@lid",
         "addressingMode": "lid"
       },
@@ -34,11 +35,56 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "62895359467829@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC450F7375A2E516CCDDF6831E533EE9",
+        "id": "AC024A735925245BBB44E947CD053DBC",
         "participant": "62895359467829@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:00:57.362Z"
+    "processedAt": "2026-10-05T13:50:47.277Z",
+    "deleted": true,
+    "deletedAt": "2026-10-06T10:28:55.526Z"
+  },
+  "AC2070556CC076C3F96391258386CE5D": {
+    "id": "AC2070556CC076C3F96391258386CE5D",
+    "sender": "62895359467829@s.whatsapp.net",
+    "name": "Tisna",
+    "type": "videoMessage",
+    "arrivedAt": "2026-10-06T10:13:26.280Z",
+    "read": true,
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "62895359467829",
+    "resolvedPn": "62895359467829@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "62895359467829@s.whatsapp.net",
+      "fromMe": false,
+      "id": "AC2070556CC076C3F96391258386CE5D",
+      "participant": "198689532428341@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-10-06T10:13:30.224Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "62895359467829@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC2070556CC076C3F96391258386CE5D",
+        "participant": "198689532428341@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "62895359467829@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC2070556CC076C3F96391258386CE5D",
+        "participant": "62895359467829@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-06T10:13:30.223Z"
   }
 }

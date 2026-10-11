@@ -1,13 +1,14 @@
 {
-  "AC42E5750863C40A4F6563A586970721": {
-    "id": "AC42E5750863C40A4F6563A586970721",
+  "AC6ED33EFA7E84010D24650E34D6D020": {
+    "id": "AC6ED33EFA7E84010D24650E34D6D020",
     "sender": "6282228431883@s.whatsapp.net",
     "name": "Ikyysigmax",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-04T08:09:32.460Z",
+    "arrivedAt": "2026-10-06T09:41:36.116Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐳",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "6282228431883",
@@ -16,17 +17,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "6282228431883@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC42E5750863C40A4F6563A586970721",
+      "id": "AC6ED33EFA7E84010D24650E34D6D020",
       "participant": "124507108991054@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-04T09:10:46.601Z",
+    "updatedAt": "2026-10-06T09:41:59.584Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6282228431883@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC42E5750863C40A4F6563A586970721",
+        "id": "AC6ED33EFA7E84010D24650E34D6D020",
         "participant": "124507108991054@lid",
         "addressingMode": "lid"
       },
@@ -34,13 +35,56 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "6282228431883@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC42E5750863C40A4F6563A586970721",
+        "id": "AC6ED33EFA7E84010D24650E34D6D020",
         "participant": "6282228431883@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-04T08:09:41.220Z",
-    "retriedOnStartup": true,
-    "retriedAt": "2026-10-04T09:10:46.601Z"
+    "processedAt": "2026-10-06T09:41:52.689Z",
+    "deleted": true,
+    "deletedAt": "2026-10-06T09:41:59.584Z"
+  },
+  "ACDBFD3BD4BC4C1D8B012C0A4489AFD0": {
+    "id": "ACDBFD3BD4BC4C1D8B012C0A4489AFD0",
+    "sender": "6282228431883@s.whatsapp.net",
+    "name": "Ikyysigmax",
+    "type": "videoMessage",
+    "arrivedAt": "2026-10-06T09:42:37.160Z",
+    "read": true,
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "6282228431883",
+    "resolvedPn": "6282228431883@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "6282228431883@s.whatsapp.net",
+      "fromMe": false,
+      "id": "ACDBFD3BD4BC4C1D8B012C0A4489AFD0",
+      "participant": "124507108991054@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-10-06T09:42:54.993Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6282228431883@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACDBFD3BD4BC4C1D8B012C0A4489AFD0",
+        "participant": "124507108991054@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "6282228431883@s.whatsapp.net",
+        "fromMe": false,
+        "id": "ACDBFD3BD4BC4C1D8B012C0A4489AFD0",
+        "participant": "6282228431883@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-06T09:42:54.993Z"
   }
 }

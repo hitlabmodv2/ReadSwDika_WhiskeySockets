@@ -1,54 +1,13 @@
 {
-  "AC1B87BE79B75893D8EEA8651B405EEC": {
-    "id": "AC1B87BE79B75893D8EEA8651B405EEC",
-    "sender": "628388589625@s.whatsapp.net",
-    "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
-    "type": "conversation",
-    "arrivedAt": "2026-10-02T13:59:06.071Z",
-    "read": true,
-    "reacted": true,
-    "emoji": "🐡",
-    "resolve": "PN langsung ✓",
-    "source": "status",
-    "number": "628388589625",
-    "resolvedPn": "628388589625@s.whatsapp.net",
-    "messageKey": {
-      "remoteJid": "status@broadcast",
-      "remoteJidAlt": "628388589625@s.whatsapp.net",
-      "fromMe": false,
-      "id": "AC1B87BE79B75893D8EEA8651B405EEC",
-      "participant": "82828679200798@lid",
-      "addressingMode": "lid"
-    },
-    "updatedAt": "2026-10-02T13:59:25.660Z",
-    "receiptKeys": [
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "628388589625@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC1B87BE79B75893D8EEA8651B405EEC",
-        "participant": "82828679200798@lid",
-        "addressingMode": "lid"
-      },
-      {
-        "remoteJid": "status@broadcast",
-        "remoteJidAlt": "628388589625@s.whatsapp.net",
-        "fromMe": false,
-        "id": "AC1B87BE79B75893D8EEA8651B405EEC",
-        "participant": "628388589625@s.whatsapp.net",
-        "addressingMode": "lid"
-      }
-    ],
-    "processedAt": "2026-10-02T13:59:25.659Z"
-  },
-  "AC3A8EA0E727265F8F9DDC4A80687957": {
-    "id": "AC3A8EA0E727265F8F9DDC4A80687957",
+  "AC651B6A71C5D448F5C367117732A1F2": {
+    "id": "AC651B6A71C5D448F5C367117732A1F2",
     "sender": "628388589625@s.whatsapp.net",
     "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
     "type": "videoMessage",
-    "arrivedAt": "2026-10-02T14:00:10.544Z",
-    "read": false,
+    "arrivedAt": "2026-10-07T09:05:55.464Z",
+    "read": true,
     "reacted": false,
+    "reactionExpected": false,
     "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
@@ -58,23 +17,43 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "628388589625@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC3A8EA0E727265F8F9DDC4A80687957",
+      "id": "AC651B6A71C5D448F5C367117732A1F2",
       "participant": "82828679200798@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:20.446Z",
+    "updatedAt": "2026-10-07T09:06:10.338Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "628388589625@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC651B6A71C5D448F5C367117732A1F2",
+        "participant": "82828679200798@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "628388589625@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC651B6A71C5D448F5C367117732A1F2",
+        "participant": "628388589625@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-07T09:06:04.106Z",
     "deleted": true,
-    "deletedAt": "2026-10-02T14:00:20.446Z"
+    "deletedAt": "2026-10-07T09:06:10.338Z"
   },
-  "ACEB58FBB319FA169E6B004B1909E5FF": {
-    "id": "ACEB58FBB319FA169E6B004B1909E5FF",
+  "ACA350C8E874860EDE3B79546E4701BD": {
+    "id": "ACA350C8E874860EDE3B79546E4701BD",
     "sender": "628388589625@s.whatsapp.net",
     "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
     "type": "imageMessage",
-    "arrivedAt": "2026-10-02T14:00:10.606Z",
+    "arrivedAt": "2026-10-07T09:05:55.716Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐟",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "628388589625",
@@ -83,17 +62,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "628388589625@s.whatsapp.net",
       "fromMe": false,
-      "id": "ACEB58FBB319FA169E6B004B1909E5FF",
+      "id": "ACA350C8E874860EDE3B79546E4701BD",
       "participant": "82828679200798@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:20.446Z",
+    "updatedAt": "2026-10-07T09:06:10.339Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "628388589625@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACEB58FBB319FA169E6B004B1909E5FF",
+        "id": "ACA350C8E874860EDE3B79546E4701BD",
         "participant": "82828679200798@lid",
         "addressingMode": "lid"
       },
@@ -101,24 +80,25 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "628388589625@s.whatsapp.net",
         "fromMe": false,
-        "id": "ACEB58FBB319FA169E6B004B1909E5FF",
+        "id": "ACA350C8E874860EDE3B79546E4701BD",
         "participant": "628388589625@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:00:18.891Z",
+    "processedAt": "2026-10-07T09:06:09.305Z",
     "deleted": true,
-    "deletedAt": "2026-10-02T14:00:20.446Z"
+    "deletedAt": "2026-10-07T09:06:10.339Z"
   },
-  "AC6C0C54445816F2A52E8AA176015CEB": {
-    "id": "AC6C0C54445816F2A52E8AA176015CEB",
+  "AC4A0F054A8C0C72C2D6FCA16CD9CCB2": {
+    "id": "AC4A0F054A8C0C72C2D6FCA16CD9CCB2",
     "sender": "628388589625@s.whatsapp.net",
     "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
     "type": "imageMessage",
-    "arrivedAt": "2026-10-02T14:00:20.602Z",
+    "arrivedAt": "2026-10-07T09:05:55.717Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐙",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "628388589625",
@@ -127,17 +107,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "628388589625@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC6C0C54445816F2A52E8AA176015CEB",
+      "id": "AC4A0F054A8C0C72C2D6FCA16CD9CCB2",
       "participant": "82828679200798@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-02T14:00:38.191Z",
+    "updatedAt": "2026-10-07T09:06:10.460Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "628388589625@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC6C0C54445816F2A52E8AA176015CEB",
+        "id": "AC4A0F054A8C0C72C2D6FCA16CD9CCB2",
         "participant": "82828679200798@lid",
         "addressingMode": "lid"
       },
@@ -145,22 +125,25 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "628388589625@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC6C0C54445816F2A52E8AA176015CEB",
+        "id": "AC4A0F054A8C0C72C2D6FCA16CD9CCB2",
         "participant": "628388589625@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-02T14:00:38.191Z"
+    "processedAt": "2026-10-07T09:06:06.908Z",
+    "deleted": true,
+    "deletedAt": "2026-10-07T09:06:10.460Z"
   },
-  "AC8613D829B7C8E5D6CDA4AA64A61B42": {
-    "id": "AC8613D829B7C8E5D6CDA4AA64A61B42",
+  "AC269C21FC842681F1253F795F2A0419": {
+    "id": "AC269C21FC842681F1253F795F2A0419",
     "sender": "628388589625@s.whatsapp.net",
     "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
     "type": "imageMessage",
-    "arrivedAt": "2026-10-03T06:15:57.430Z",
+    "arrivedAt": "2026-10-07T09:05:55.806Z",
     "read": true,
-    "reacted": true,
-    "emoji": "🐳",
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
     "resolve": "PN langsung ✓",
     "source": "status",
     "number": "628388589625",
@@ -169,17 +152,17 @@
       "remoteJid": "status@broadcast",
       "remoteJidAlt": "628388589625@s.whatsapp.net",
       "fromMe": false,
-      "id": "AC8613D829B7C8E5D6CDA4AA64A61B42",
+      "id": "AC269C21FC842681F1253F795F2A0419",
       "participant": "82828679200798@lid",
       "addressingMode": "lid"
     },
-    "updatedAt": "2026-10-03T06:16:05.497Z",
+    "updatedAt": "2026-10-07T09:06:10.463Z",
     "receiptKeys": [
       {
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "628388589625@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC8613D829B7C8E5D6CDA4AA64A61B42",
+        "id": "AC269C21FC842681F1253F795F2A0419",
         "participant": "82828679200798@lid",
         "addressingMode": "lid"
       },
@@ -187,11 +170,99 @@
         "remoteJid": "status@broadcast",
         "remoteJidAlt": "628388589625@s.whatsapp.net",
         "fromMe": false,
-        "id": "AC8613D829B7C8E5D6CDA4AA64A61B42",
+        "id": "AC269C21FC842681F1253F795F2A0419",
         "participant": "628388589625@s.whatsapp.net",
         "addressingMode": "lid"
       }
     ],
-    "processedAt": "2026-10-03T06:16:05.497Z"
+    "processedAt": "2026-10-07T09:06:00.735Z",
+    "deleted": true,
+    "deletedAt": "2026-10-07T09:06:10.463Z"
+  },
+  "AC968556AF55C69CA0E431AB826F4A58": {
+    "id": "AC968556AF55C69CA0E431AB826F4A58",
+    "sender": "628388589625@s.whatsapp.net",
+    "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
+    "type": "videoMessage",
+    "arrivedAt": "2026-10-07T09:06:10.465Z",
+    "read": true,
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "628388589625",
+    "resolvedPn": "628388589625@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "628388589625@s.whatsapp.net",
+      "fromMe": false,
+      "id": "AC968556AF55C69CA0E431AB826F4A58",
+      "participant": "82828679200798@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-10-07T09:06:12.862Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "628388589625@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC968556AF55C69CA0E431AB826F4A58",
+        "participant": "82828679200798@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "628388589625@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC968556AF55C69CA0E431AB826F4A58",
+        "participant": "628388589625@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-07T09:06:12.862Z"
+  },
+  "AC235AD57054507F2EC70AFA0D55041A": {
+    "id": "AC235AD57054507F2EC70AFA0D55041A",
+    "sender": "628388589625@s.whatsapp.net",
+    "name": "𝙢𝙖𝙪𝙡𝙖𝙣𝙖 𝙣𝙜𝙚𝙣",
+    "type": "imageMessage",
+    "arrivedAt": "2026-10-08T04:11:10.327Z",
+    "read": true,
+    "reacted": false,
+    "reactionExpected": false,
+    "emoji": null,
+    "resolve": "PN langsung ✓",
+    "source": "status",
+    "number": "628388589625",
+    "resolvedPn": "628388589625@s.whatsapp.net",
+    "messageKey": {
+      "remoteJid": "status@broadcast",
+      "remoteJidAlt": "628388589625@s.whatsapp.net",
+      "fromMe": false,
+      "id": "AC235AD57054507F2EC70AFA0D55041A",
+      "participant": "82828679200798@lid",
+      "addressingMode": "lid"
+    },
+    "updatedAt": "2026-10-08T04:11:24.362Z",
+    "receiptKeys": [
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "628388589625@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC235AD57054507F2EC70AFA0D55041A",
+        "participant": "82828679200798@lid",
+        "addressingMode": "lid"
+      },
+      {
+        "remoteJid": "status@broadcast",
+        "remoteJidAlt": "628388589625@s.whatsapp.net",
+        "fromMe": false,
+        "id": "AC235AD57054507F2EC70AFA0D55041A",
+        "participant": "628388589625@s.whatsapp.net",
+        "addressingMode": "lid"
+      }
+    ],
+    "processedAt": "2026-10-08T04:11:24.362Z"
   }
 }
